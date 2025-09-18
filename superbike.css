@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+}
+
+header {
+  background-color: #000;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bike-details {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.bike-details img {
+  max-width: 50%;
+  border-radius: 10px;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.price {
+  font-size: 20px;
+  color: #27ae60;
+  margin: 10px 0;
+}
+
+.emi {
+  font-size: 16px;
+  color: #888;
+}
+
+.btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #000000;
+}
+
+.specs {
+  margin-top: 30px;
+}
+
+.specs h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.specs ul {
+  list-style: none;
+  padding: 0;
+}
+
+.specs li {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #000;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.features {
+  margin-top: 30px;
+}
+
+.features h3 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.features-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.features-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.features-list li {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.specs-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 16px;
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.specs-link:hover {
+  text-decoration: underline;
+}

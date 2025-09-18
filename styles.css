@@ -1,0 +1,242 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+}
+
+/* Cover Page Styles */
+.cover {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.cover video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.cover-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.cover h1 {
+  font-size: 4rem;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.cover .slogan {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.btn-book {
+  background-color: #e63946;
+  color: white;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn-book:hover {
+  background-color: #d62c2f;
+}
+
+/* Book Now Section */
+.book-now-section {
+  background-color: #fff;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.book-now-section h2 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.book-now-section p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.btn-book-now {
+  background-color: #e63946;
+  color: white;
+  padding: 12px 25px;
+  font-size: 1.3rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn-book-now:hover {
+  background-color: #d62c2f;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #333;
+  color: white;
+  padding: 50px 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer-about, .footer-contact, .footer-social {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.footer-about h3, .footer-contact h3, .footer-social h3 {
+  font-size: 1.8rem;
+  color: #e63946;
+  margin-bottom: 15px;
+}
+
+.footer-about p, .footer-contact p {
+  font-size: 1rem;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.footer-social a {
+  margin: 0 10px;
+}
+
+.footer-social img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s ease;
+}
+
+.footer-social img:hover {
+  transform: scale(1.2);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background-color: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .footer-about, .footer-contact, .footer-social {
+      margin-right: 0;
+      margin-bottom: 20px;
+  }
+
+  .cover h1 {
+      font-size: 3rem;
+  }
+
+  .cover .slogan {
+      font-size: 1.2rem;
+  }
+
+  .btn-book, .btn-book-now {
+      font-size: 1rem;
+      padding: 8px 16px;
+  }
+
+  .book-now-section h2 {
+      font-size: 2rem;
+  }
+}
+#info {
+  background: #1a1a1a; /* Dark gray background */
+  color: #fff; /* Light red text color */
+  padding: 60px 20px;
+}
+
+#info h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+#info p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    color: white;
+    border: 2px solid white; /* Debugging: Add red border to see if it's there */
+    z-index: 1000;
+}
+
+.nav-left h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.nav-right {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    background: #ff4500;
+    border-radius: 5px;
+}
+
+.btn-signup {
+    background: #008cff;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}

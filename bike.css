@@ -1,0 +1,213 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 10px 0;
+}
+
+.nav-links {
+    list-style: none;
+    text-align: center;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+/* Enable hover dropdown */
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+
+/* Cover Page */
+header.cover {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+header.cover video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.cover-content {
+    text-align: center;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cover-content h1 {
+    font-size: 4rem;
+    margin: 0;
+}
+
+.cover-content .slogan {
+    font-size: 1.5rem;
+}
+
+/* Bike Info Section */
+.bike-info {
+    padding: 50px 0;
+    background-color: #fff;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bike-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.bike-images {
+    flex: 0 0 60%;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+
+.bike-images .image-slide {
+    display: flex;
+    animation: slide 15s infinite linear;
+}
+
+.bike-images img {
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.bike-details {
+    flex: 0 0 35%;
+    padding: 0 20px;
+}
+
+.bike-details h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.bike-details p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-100%); }
+    50% { transform: translateX(-200%); }
+    75% { transform: translateX(-300%); }
+    100% { transform: translateX(-400%); }
+}
+
+/* Adjustments for smaller screens */
+@media (max-width: 768px) {
+    .bike-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .bike-images {
+        width: 100%;
+    }
+    
+    .bike-details {
+        width: 100%;
+    }
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* General Bike Section Style */
+.bike-info {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px 25px;
+    margin-bottom: 40px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.bike-info:hover {
+    transform: scale(1.01);
+}
+
+.bike-info img {
+    max-height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+.bike-info h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.bike-info ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.bike-info ul li {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Custom Colors for Each Bike */
+#bike1 h2 { color: #007bff; }   /* Ninja H2R - Blue */
+#bike2 h2 { color: #dc3545; }   /* Panigale V4 - Red */
+#bike3 h2 { color: #343a40; }   /* S1000RR - Dark */
+#bike4 h2 { color: #ffc107; }   /* Hayabusa - Yellow */
+#bike5 h2 { color: #0dcaf0; }   /* YZF-R1 - Sky Blue */
+#bike6 h2 { color: #6610f2; }   /* RSV4 - Purple */
+#bike7 h2 { color: #e83e8c; }   /* Fireblade SP - Pink */
+#bike8 h2 { color: #20c997; }   /* F4 RC - Teal */
+#bike9 h2 { color: #fd7e14; }   /* RC 8C - Orange */
+#bike10 h2 { color: #198754; }  /* Speed Triple - Green */
+
+/* Responsive */
+@media (max-width: 768px) {
+    .bike-info {
+        text-align: center;
+    }
+
+    .bike-info img {
+        margin-bottom: 20px;
+    }
+}

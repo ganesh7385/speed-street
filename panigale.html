@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ducati Panigale V4</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .carousel-item img {
+      height: 350px;
+      object-fit: cover;
+    }
+    .bike-info h2 {
+      font-weight: 700;
+    }
+    .bike-info ul li {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+    .sidebar {
+      position: fixed;
+      top: 0;
+      right: -400px;
+      width: 400px;
+      height: 100%;
+      background: #333;
+      color: white;
+      box-shadow: -4px 0 15px rgba(0, 0, 0, 0.3);
+      transition: right 0.4s ease-in-out;
+      z-index: 1000;
+      border-radius: 10px 0 0 10px;
+      display: flex;
+      flex-direction: column;
+    }
+    .sidebar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: #ff4757;
+      color: white;
+      border-radius: 10px 0 0 0;
+      font-size: 18px;
+    }
+    .sidebar-content {
+      padding: 20px;
+      flex-grow: 1;
+      overflow-y: auto;
+    }
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 28px;
+      cursor: pointer;
+      color: white;
+      transition: transform 0.2s ease;
+    }
+    .close-btn:hover {
+      transform: scale(1.2);
+    }
+    .sidebar.show {
+      right: 0;
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <header class="bg-dark text-white text-center py-4">
+    <h1>Ducati Panigale V4</h1>
+  </header>
+
+  <div class="container my-5">
+    <!-- Bike Info Section -->
+    <section class="bike-info mb-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div id="carouselBike2" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+            <div class="carousel-inner rounded shadow">
+              <div class="carousel-item active">
+                <img src="ducati 1.jpg" class="d-block w-100" alt="Ducati Panigale V4 Slide 1">
+              </div>
+              <div class="carousel-item">
+                <img src="ducati 2.jpg" class="d-block w-100" alt="Ducati Panigale V4 Slide 2">
+              </div>
+              <div class="carousel-item">
+                <img src="ducati 4.jpg" class="d-block w-100" alt="Ducati Panigale V4 Slide 3">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="text-danger">Ducati Panigale V4</h2>
+          <ul class="list-unstyled">
+            <li><strong>Engine:</strong> 1103 cc V4 Engine</li>
+            <li><strong>Top Speed:</strong> ~299+ km/h</li>
+            <li><strong>Power:</strong> 211 HP</li>
+            <li><strong>Torque:</strong> 124 Nm</li>
+            <li><strong>Mileage:</strong> 14 kmpl</li>
+          </ul>
+          <p class="price fs-4"><strong>Price:</strong> ₹ 24.50 Lakh</p>
+          <p class="emi text-muted">EMI starts from <strong>₹ 85,000/month</strong></p>
+          <button class="btn btn-danger btn-lg" onclick="openSidebar()">View Finance Offers</button>
+        </div>
+      </div>
+      <div class="mt-4">
+        <p>The Ducati Panigale V4 is the ultimate expression of Italian engineering in a superbike. Its 1103 cc Desmosedici Stradale V4 engine delivers thrilling performance, inspired by Ducati’s MotoGP racing experience. The bike’s sharp aerodynamics, agile handling, and cutting-edge electronics make it a top performer on both the street and the track.</p>
+        <p>It’s equipped with multiple riding modes, quick shifter, wheelie control, and a fully digital TFT display. The Panigale V4 combines style and power, making it one of the most desirable superbikes in the world.</p>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <div id="financeSidebar" class="sidebar">
+      <div class="sidebar-header">
+        <h3>Finance Offers</h3>
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+      </div>
+      <div class="sidebar-content">
+        <ul>
+          <li><strong>Bank A:</strong> 7.5% interest, ₹ 85,000/month</li>
+          <li><strong>Bank B:</strong> 8.2% interest, ₹ 90,000/month</li>
+          <li><strong>Bank C:</strong> 9.0% interest, ₹ 95,000/month</li>
+        </ul>
+        <hr>
+        <h4>Loan Eligibility Criteria</h4>
+        <ul>
+          <li>Minimum Age: 21 years</li>
+          <li>Maximum Age: 60 years</li>
+          <li>Minimum Salary: ₹ 50,000/month</li>
+          <li>Good CIBIL Score required</li>
+        </ul>
+        <hr>
+        <h4>Required Documents</h4>
+        <ul>
+          <li>Identity Proof (Aadhar/PAN/Passport)</li>
+          <li>Address Proof</li>
+          <li>Income Proof (Salary Slip/ITR)</li>
+          <li>Bank Statements (Last 6 months)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Top Features -->
+    <div class="features mb-5">
+      <h3 class="mb-4">Top Features</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <ul class="list-unstyled">
+            <li>✔ V4 Engine</li>
+            <li>✔ Ducati Quick Shift</li>
+            <li>✔ Full LED Lighting</li>
+            <li>✔ Cornering ABS</li>
+            <li>✔ Ducati Traction Control (DTC)</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul class="list-unstyled">
+            <li>✔ Adaptive Suspension</li>
+            <li>✔ Riding Modes</li>
+            <li>✔ Electronic Engine Braking</li>
+            <li>✔ Integrated Power Modes</li>
+            <li>✔ Ducati Wheelie Control</li>
+          </ul>
+        </div>
+      </div>
+      <a href="booking-form.html" class="btn btn-link text-danger mt-3">Book Your Bike now &gt;</a>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Ducati Motors. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function openSidebar() {
+      document.getElementById("financeSidebar").classList.add("show");
+    }
+
+    function closeSidebar() {
+      document.getElementById("financeSidebar").classList.remove("show");
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
